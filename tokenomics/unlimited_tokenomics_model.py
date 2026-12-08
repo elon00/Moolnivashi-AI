@@ -1,12 +1,12 @@
-# -*- coding: utf-8 -*-
 """
 Unlimited Lifetime Supply Tokenomics Engine with Bounded Emission Caps ($E_t <= 5,000,000/yr)
 Formula:
   S_{t+1} = S_t + M_t - B_t
   0 <= M_t <= min(R_t, E_t)
 """
-import time
 import json
+import time
+
 
 class UnlimitedTokenomicsEngine:
     def __init__(self, ticker: str, initial_supply: float = 100_000_000.0, annual_emission_cap: float = 5_000_000.0):

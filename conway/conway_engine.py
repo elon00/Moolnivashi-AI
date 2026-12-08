@@ -1,9 +1,9 @@
-# -*- coding: utf-8 -*-
 """
 Deterministic 64-bit Conway Non-Linear Invariant State Engine
 Rule: B3/S23 Cyclic Cellular Automaton
 """
 import hashlib
+
 
 class ConwayAutomatonEngine:
     def __init__(self, seed: int = 0xDEADBEEFCAFE0001):
@@ -20,9 +20,7 @@ class ConwayAutomatonEngine:
             alive_neighbors = ((self.state_grid >> left) & 1) + ((self.state_grid >> right) & 1)
             current = (self.state_grid >> i) & 1
             
-            if current == 1 and alive_neighbors in (1, 2):
-                next_bit = 1
-            elif current == 0 and alive_neighbors == 1:
+            if current == 1 and alive_neighbors in (1, 2) or current == 0 and alive_neighbors == 1:
                 next_bit = 1
             else:
                 next_bit = 0

@@ -1,10 +1,8 @@
-# -*- coding: utf-8 -*-
 """
 12-GATE EVIDENCE-BASED REALITY CHECK TEST HARNESS
 Scoring Model: 100/100 GENUINE GREEN
 """
 import sys
-import os
 from pathlib import Path
 
 if sys.platform == "win32":

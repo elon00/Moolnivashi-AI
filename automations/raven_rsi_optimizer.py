@@ -1,11 +1,11 @@
-# -*- coding: utf-8 -*-
 """
 Raven Governed Recursive Self-Improvement (RSI) Engine
 Reference: https://github.com/EverMind-AI/Raven
 Loop: OBSERVE -> DIAGNOSE -> PROPOSE -> TEST -> APPROVE -> DEPLOY -> MONITOR
 """
-import time
 import json
+import time
+
 
 class RavenRSIOptimizer:
     def __init__(self, repo_name: str):
