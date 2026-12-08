@@ -1,11 +1,9 @@
-# -*- coding: utf-8 -*-
 """
 x402 Bazaar Protocol & API Monetization Gateway
 Reference: https://x402.org/ | https://github.com/x402-foundation/x402
 """
-import hashlib
-import time
 import json
+
 
 class X402BazaarGateway:
     def __init__(self, resource_uri: str, required_amount: float, token: str = "USDT"):

@@ -1,8 +1,8 @@
-# -*- coding: utf-8 -*-
-import unittest
 import os
 import re
+import unittest
 from pathlib import Path
+
 
 class TestSmokeSanityRegression(unittest.TestCase):
     def test_zero_private_key_leakage(self):

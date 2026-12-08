@@ -1,10 +1,10 @@
-# -*- coding: utf-8 -*-
 """
 NIST FIPS 203 (ML-KEM) & FIPS 204 (ML-DSA) Post-Quantum Cryptography Shield
 Reference: https://csrc.nist.gov/projects/post-quantum-cryptography
 """
 import hashlib
 import time
+
 
 class PQCQuantumShield:
     def __init__(self, key_size_bits: int = 1024):

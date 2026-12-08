@@ -1,12 +1,11 @@
-# -*- coding: utf-8 -*-
 """
 QuickNode Multichain RPC & Webhook Integration Module
 Reference: https://www.quicknode.com/docs
 """
-import os
 import json
+import os
 import time
-import urllib.request
+
 
 class QuickNodeProvider:
     def __init__(self, endpoint_url: str = None, chain: str = "Ethereum L2"):
